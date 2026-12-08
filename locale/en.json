@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Sand AI Console",
+    "description": "Adds a \"Sand AI Console\" panel to the left sidebar: create video generation tasks through the Sand AI open API (magi-2), upload reference images, videos and audio, track queued and processing tasks live, preview and download results, and create or inspect offline batch jobs (JSONL submission, progress and per-row results). On first use, enter your Sand AI API key under \"API key\" in the panel header; the key is kept in the local credential store and every request to api.sandai.cn is relayed by the local DSH host. Disabling the plugin removes the panel; tasks already created keep running on Sand AI. Generation is billed at CNY 0.5 per second, so confirm the duration before submitting."
+  }
+}
