@@ -29,3 +29,7 @@
 - **AI 助手**：把当前提示词、生成设置、参考素材数量和反馈组装成指令，打开一个新的 DSH 会话并预填，发送后由 `magi2-prompt-guide-skill` 输出可直接提交的提示词，再复制回提示词框即可。宿主没有可用会话时退回「复制指令」。
 
 提示词框下方会实时显示检查结果（通过 / 需注意 / 待确认），点击可直接打开检查清单。参考素材的引用顺序遵循上传顺序：第 1 张图用 `@图1`（英文提示词用 `@image1`），第 1 段视频用 `@视频1`，以此类推。
+
+## 许可证
+
+本插件代码采用 [MIT 许可证](./LICENSE)。`skills/magi2-prompt-guide-skill/` 目录下的内容来自 Sand AI 官方仓库 [SandAI-org/magi-skills](https://github.com/SandAI-org/magi-skills)，版权归原作者所有，不在本插件 MIT 许可的授权范围内。

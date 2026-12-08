@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "license": "MIT",
   "description": "Sand AI 视频生成控制台：在左侧面板创建生成任务、跟踪进度、管理离线批量任务",
   "engines": {
     "dsh": "^0.2.3-alpha.3"
